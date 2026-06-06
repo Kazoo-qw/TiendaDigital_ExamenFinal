@@ -1,0 +1,67 @@
+/* Tarjeta de producto */
+.product-card {
+  background-color: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 3px;
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.13);
+}
+
+/* Contenedor de la imagen (parte de arriba) */
+.pc-img-wrapper {
+  width: 100%;
+  height: 190px;
+  background-color: #efefef;
+  overflow: hidden;
+}
+
+.pc-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Parte de abajo con el texto */
+.pc-contenido {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/* Título subrayado de color azul link */
+.pc-titulo {
+  font-size: 14px;
+  font-weight: normal;
+  color: #1a0dab;
+  text-decoration: underline;
+  margin-bottom: 6px;
+}
+
+/* Descripción gris, recortada a 3 líneas */
+.pc-descripcion {
+  font-size: 13px;
+  color: #767676;
+  line-height: 1.45;
+  flex: 1;
+  margin-bottom: 10px;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Precio en negrita y alineado a la derecha */
+.pc-precio {
+  font-size: 18px;
+  font-weight: bold;
+  color: #222;
+  text-align: right;
+}

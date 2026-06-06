@@ -1,0 +1,27 @@
+.ul-cargando {
+  color: #777;
+  font-size: 15px;
+  padding: 20px 0;
+}
+
+/* Mismo estilo de título que en productos */
+.ul-titulo {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 24px;
+  font-weight: normal;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+/* Grilla de 3 columnas para los usuarios */
+.ul-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+@media (max-width: 900px) {
+  .ul-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

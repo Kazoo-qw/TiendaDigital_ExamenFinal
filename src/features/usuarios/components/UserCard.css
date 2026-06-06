@@ -1,0 +1,51 @@
+/* Tarjeta de usuario con diseño horizontal */
+.user-card {
+  background-color: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+/* Círculo del avatar */
+.uc-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: #bdbdbd;
+  overflow: hidden;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Imagen del avatar */
+.uc-avatar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Inicial del nombre como respaldo */
+.uc-avatar-inicial {
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Nombre del usuario en negrita */
+.uc-nombre {
+  font-size: 14px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 3px;
+}
+
+/* Correo en gris y letra más pequeña */
+.uc-email {
+  font-size: 12px;
+  color: #777;
+}
