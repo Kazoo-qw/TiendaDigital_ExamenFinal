@@ -3,6 +3,7 @@ import { limpiarImagen } from '../../../shared/utils'
 import './ProductCard.css'
 
 function ProductCard({ producto }) {
+  console.log('Producto completo:', producto)
   // Hook para redireccionar a la página de detalle al hacer clic
   const navigate = useNavigate()
 
@@ -37,7 +38,11 @@ function ProductCard({ producto }) {
         <h3 className="pc-titulo">{producto.title}</h3>
 
         {/* Descripción corta en gris */}
-        <p className="pc-descripcion">{producto.description}</p>
+        <p className="pc-descripcion">
+        {producto.description && producto.description.trim() !== ''
+          ? producto.description
+          : 'Sin descripción disponible.'}
+        </p>
 
         {/* Precio en negrita alineado a la derecha */}
         <p className="pc-precio">${producto.price}</p>

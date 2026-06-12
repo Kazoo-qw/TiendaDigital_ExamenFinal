@@ -45,17 +45,13 @@
   margin-bottom: 6px;
 }
 
-/* Descripción gris, recortada a 3 líneas */
+/* Descripción gris */
 .pc-descripcion {
   font-size: 13px;
   color: #767676;
   line-height: 1.45;
   flex: 1;
   margin-bottom: 10px;
-  display: -webkit-box;
-  -webkit-line-clamp: 3;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
 }
 
 /* Precio en negrita y alineado a la derecha */
